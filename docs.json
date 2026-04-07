@@ -28,6 +28,10 @@
         ]
       },
       {
+        "group": "New Tab x2",
+        "pages": []
+      },
+      {
         "group": "Features",
         "pages": [
           "features/tracking",
