@@ -1,0 +1,56 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Caffiend",
+  "theme": "almond",
+  "logo": {
+    "light": "https://media.brand.dev/60a90780-779d-4b80-a52e-b7b5166da58e.png",
+    "dark": "https://media.brand.dev/60a90780-779d-4b80-a52e-b7b5166da58e.png"
+  },
+  "favicon": "https://icons.duckduckgo.com/ip3/babeljs.io.ico",
+  "colors": {
+    "primary": "#f1d262",
+    "light": "#7c6c34",
+    "dark": "#19160b"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/jamesberke/caffiend"
+    }
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Features",
+        "pages": [
+          "features/tracking",
+          "features/caffeine-levels",
+          "features/stats",
+          "features/history"
+        ]
+      },
+      {
+        "group": "Account",
+        "pages": [
+          "account/sign-up",
+          "account/log-in",
+          "account/password-reset"
+        ]
+      },
+      {
+        "group": "Reference",
+        "pages": [
+          "reference/coffee-options",
+          "reference/caffeine-half-life"
+        ]
+      }
+    ]
+  }
+}

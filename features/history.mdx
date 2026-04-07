@@ -1,0 +1,42 @@
+---
+title: "History"
+description: "Browse every coffee you've logged, with caffeine and cost details for each entry."
+---
+
+The History view shows every coffee entry you've logged, displayed as a row of coffee mug icons sorted from newest to oldest.
+
+## Reading your history
+
+Each icon represents one logged drink. Hover over an icon to see a tooltip with four pieces of information:
+
+```
+CoffeeName | timeAgo | $cost | remainingMg/originalMg
+```
+
+| Field | Description |
+|-------|-------------|
+| **CoffeeName** | The drink you logged (e.g. "Latte") |
+| **timeAgo** | How long ago you consumed it (e.g. "2H 30M" or "1D 4H") |
+| **$cost** | What you paid for that drink |
+| **remainingMg/originalMg** | How much caffeine from that drink is still active vs. what it started with |
+
+## Remaining vs. original caffeine
+
+Each entry shows two caffeine numbers:
+
+- **Original caffeine** — the mg of caffeine in the drink when you consumed it (e.g. 80mg for a Latte)
+- **Remaining caffeine** — how much of that caffeine is still active in your system right now, after accounting for time elapsed and half-life decay
+
+For example, a 95mg black coffee logged 10 hours ago might show **23.75mg/95mg**, meaning about a quarter of that caffeine is still active.
+
+<Info>
+  The remaining caffeine shown for each entry is specific to that drink. Your total active caffeine level in the Stats view is the sum of remaining caffeine across all recent entries.
+</Info>
+
+## The 48-hour cutoff
+
+Entries older than 48 hours still appear in your history, but they no longer contribute to your **Active Caffeine Level** stat. After 48 hours, caffeine from any drink has decayed to a negligible amount.
+
+<Note>
+  Your history is permanent — older entries don't disappear, they just stop affecting your real-time caffeine level.
+</Note>

@@ -1,0 +1,38 @@
+---
+title: "Caffeine Levels"
+description: "Understand how Caffiend calculates and displays your active caffeine level in real time."
+---
+
+The **Active Caffeine Level** stat shows how much caffeine is currently active in your system, in milligrams (mg). It updates in real time based on what you've logged and when you logged it.
+
+## How the level is calculated
+
+Caffeine doesn't stay at its original strength after you consume it — your body metabolizes it over time. Caffiend models this using a **5-hour half-life**, meaning the caffeine from any given drink drops to half its original amount every 5 hours.
+
+For example, a 95mg black coffee logged 5 hours ago contributes roughly 47.5mg to your current level.
+
+<Info>
+  For a detailed explanation of the half-life formula and how it applies to each entry, see the [Caffeine Half-Life reference](/reference/caffeine-half-life).
+</Info>
+
+## 48-hour window
+
+Only entries from the **last 48 hours** count toward your active caffeine level. Anything older than that no longer affects this number, though it still appears in your [history](/features/history).
+
+<Note>
+  After 48 hours, even a high-caffeine drink contributes less than 1mg, so this cutoff has no meaningful effect on accuracy.
+</Note>
+
+## Status levels
+
+Your active caffeine level is assigned a status badge based on how much caffeine is currently in your system.
+
+| Status   | Threshold     | What it means |
+|----------|---------------|---------------|
+| Low      | Under 100mg   | Caffeine levels are mild, resulting in a light boost in alertness with minimal side effects. |
+| Moderate | 100–200mg     | A moderate amount of caffeine leads to noticeable stimulation, increased focus, and potential restlessness. |
+| High     | Over 200mg    | Elevated caffeine levels can cause jitteriness, rapid heartbeat, and trouble concentrating, signaling an excessive intake. |
+
+<Warning>
+  A **High** status means you've consumed a significant amount of caffeine. Consider waiting before your next drink.
+</Warning>

@@ -1,0 +1,67 @@
+{
+  "projectType": "saas",
+  "projectName": "Caffiend",
+  "projectDescription": "A web app for coffee enthusiasts to track caffeine intake, monitor blood caffeine levels in real time, and analyze spending habits.",
+  "theme": "almond",
+  "primaryColor": "#f1d262",
+  "lightColor": "#7c6c34",
+  "darkColor": "#19160b",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get Started",
+        "pages": [
+          "introduction",
+          "quickstart"
+        ]
+      },
+      {
+        "group": "Features",
+        "pages": [
+          "features/tracking",
+          "features/caffeine-levels",
+          "features/stats",
+          "features/history"
+        ]
+      },
+      {
+        "group": "Account",
+        "pages": [
+          "account/sign-up",
+          "account/log-in",
+          "account/password-reset"
+        ]
+      },
+      {
+        "group": "Reference",
+        "pages": [
+          "reference/coffee-options",
+          "reference/caffeine-half-life"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Log any coffee or energy drink with one click",
+    "Real-time active caffeine level calculation using half-life formula",
+    "Daily and total spending tracker",
+    "Top coffees breakdown with purchase counts and percentages",
+    "Consumption history timeline with hover details",
+    "Account-based data persistence via Firebase",
+    "35+ coffee and energy drink options"
+  ],
+  "publicApiSurface": [
+    "Sign up with email and password",
+    "Log in with email and password",
+    "Reset password via email",
+    "Log out",
+    "Add coffee entry (name, cost, time since consumption)",
+    "View active caffeine level (mg)",
+    "View daily caffeine average",
+    "View daily cost average",
+    "View total cost",
+    "View average number of coffees per day",
+    "View top 3 most consumed coffees",
+    "Browse consumption history timeline"
+  ]
+}
